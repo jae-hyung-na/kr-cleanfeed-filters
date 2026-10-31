@@ -62,6 +62,7 @@ fmkorea.com##li.li_best2_pop1
 fmkorea.com##li.li_best2_hotdeal1
 ! fmkorea "poten galleries" blcok
 fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="mid=politics"])
+fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="mid=hotdeal"])
 fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="mid=mystery"])
 fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="mid=afreecatv"])
 fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="mid=chzzk"])

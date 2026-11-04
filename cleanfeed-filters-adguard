@@ -60,24 +60,6 @@ fmkorea.com##html > body > div.fm_hot_key
 ! fmkorea "best top-exposed posts" remove
 fmkorea.com##li.li_best2_pop1
 fmkorea.com##li.li_best2_hotdeal1
-! fmkorea "poten galleries" blcok
-fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="mid=politics"])
-fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="mid=hotdeal"])
-fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="mid=mystery"])
-fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="mid=afreecatv"])
-fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="mid=chzzk"])
-fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="mid=starcraft"])
-fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="mid=vtuber"])
-fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="mid=lol"])
-fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="mid=lol_foreign"])
-fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="mid=fm27data"])
-fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="mid=fm27free"])
-fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="mid=fm26free"])
-fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="mid=fm24free"])
-fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="midother_sports"])
-fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="mid=fifa_online"])
-fmkorea.com##body:has(a[href*="/best"]) li:has(a[href*="mid=valorant"])
-! 
 ! dcinside_cleanfeed
 ! 
 ! dcinside "recent visit gallery UI" remove
